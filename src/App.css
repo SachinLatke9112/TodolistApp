@@ -36,3 +36,45 @@
     transform: rotate(360deg);
   }
 }
+body {
+  background: #F9F8F6;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+.btn-success {
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.todo-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.todo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn-danger {
+  border-radius: 8px;
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+}
